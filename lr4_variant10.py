@@ -1,4 +1,4 @@
-"""Лабораторная работа №4 «Задача о рюкзаке», вариант 10.
+﻿"""Лабораторная работа №4 «Задача о рюкзаке», вариант 10.
 
 Учебный репозиторий: ITMOPython-2022 / Lab-4.
 Студент: Дейнекин Эльдар.
@@ -24,12 +24,12 @@
        что набора с положительным счётом там не существует.
 
 Как запускать (интерпретатор из задания):
-    C:/Users/Lenovo/.dsh/dsh-runtimes/dsh-primary-runtime/dependencies/python/python.exe lr4_variant10.py
-    C:/Users/Lenovo/.dsh/dsh-runtimes/dsh-primary-runtime/dependencies/python/python.exe lr4_variant10.py --all-combos
-    C:/Users/Lenovo/.dsh/dsh-runtimes/dsh-primary-runtime/dependencies/python/python.exe lr4_variant10.py --show-dp
+    python lr4_variant10.py
+    python lr4_variant10.py --all-combos
+    python lr4_variant10.py --show-dp
 
 Запуск тестов (из каталога Lab-4):
-    C:/Users/Lenovo/.dsh/dsh-runtimes/dsh-primary-runtime/dependencies/python/python.exe -m unittest test_lr4_variant10 -v
+    python -m unittest test_lr4_variant10 -v
 
 Внешние пакеты не требуются: используется только стандартная библиотека.
 """

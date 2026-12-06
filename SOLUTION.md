@@ -1,4 +1,4 @@
-# Лабораторная работа №4 — задача о рюкзаке (вариант 10)
+﻿# Лабораторная работа №4 — задача о рюкзаке (вариант 10)
 
 **Студент:** Дейнекин Эльдар
 **Репозиторий:** ITMOPython-2022 / Lab-4
@@ -100,10 +100,10 @@
 Интерпретатор из задания:
 
 ```powershell
-C:\Users\Lenovo\.dsh\dsh-runtimes\dsh-primary-runtime\dependencies\python\python.exe lr4_variant10.py
-C:\Users\Lenovo\.dsh\dsh-runtimes\dsh-primary-runtime\dependencies\python\python.exe lr4_variant10.py --show-dp
-C:\Users\Lenovo\.dsh\dsh-runtimes\dsh-primary-runtime\dependencies\python\python.exe lr4_variant10.py --all-combos
-C:\Users\Lenovo\.dsh\dsh-runtimes\dsh-primary-runtime\dependencies\python\python.exe -m unittest test_lr4_variant10 -v
+python lr4_variant10.py
+python lr4_variant10.py --show-dp
+python lr4_variant10.py --all-combos
+python -m unittest test_lr4_variant10 -v
 ```
 
 Дополнительные ключи: `--rows`, `--columns` (по умолчанию 3 и 3 — строго
